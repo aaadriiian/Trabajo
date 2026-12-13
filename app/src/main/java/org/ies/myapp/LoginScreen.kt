@@ -63,8 +63,8 @@ fun LoginScreen() {
                 label = {
                     Row {
                         Icon(
-                            imageVector = Icons.Default.Person,// Icono predeterminado de "Home"
-                            contentDescription = "Icono de Inicio" // Descripción para accesibilidad
+                            imageVector = Icons.Default.Person,
+                            contentDescription = "Icono de Inicio"
                         )
                         Text("Username")
                     }
